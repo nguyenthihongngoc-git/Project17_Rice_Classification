@@ -1,0 +1,9 @@
+name,data_type,unit,description,role,available_at
+Area,float,pixel_squared,Diện tích hạt gạo,feature,after_extraction
+Perimeter,float,pixel,Chu vi hạt gạo,feature,after_extraction
+Major_Axis_Length,float,pixel,Chiều dài trục chính,feature,after_extraction
+Minor_Axis_Length,float,pixel,Chiều dài trục phụ,feature,after_extraction
+Eccentricity,float,ratio,Độ lệch tâm của hình ellipse,feature,after_extraction
+Convex_Area,float,pixel_squared,Diện tích bao lồi của hạt gạo,feature,after_extraction
+Extent,float,ratio,Tỷ lệ diện tích hạt trên hình chữ nhật bao quanh,feature,after_extraction
+Class,string,none,Nhãn giống gạo Cammeo hoặc Osmancik,target,training_only
