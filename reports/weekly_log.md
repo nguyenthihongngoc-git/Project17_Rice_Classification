@@ -76,3 +76,43 @@ khả năng import các thư viện cần thiết.
 - Phân tích tương quan giữa các biến.
 - Khảo sát sự khác biệt giữa hai giống gạo.
 - Xây dựng mô hình Baseline.
+
+## Giai đoạn phân tích khám phá dữ liệu (EDA)
+
+Ngày thực hiện: 27/12/2026.
+
+### Công việc đã thực hiện
+
+- Thiết lập môi trường Jupyter Notebook.
+- Xây dựng Notebook 01_EDA.ipynb.
+- Phân tích thống kê mô tả dữ liệu.
+- Phân tích phân bố hai lớp.
+- Phân tích Histogram của 7 đặc trưng.
+- So sánh hai giống gạo bằng Boxplot.
+- Xây dựng ma trận tương quan Pearson.
+- Phân tích Scatter Plot.
+- So sánh giá trị trung bình theo từng lớp.
+- Viết nhận xét và kết luận EDA.
+- Lưu biểu đồ và bảng kết quả phân tích.
+
+### Kết quả đạt được
+
+- Hoàn thành phân tích trên 2667 mẫu Train.
+- Tạo 5 file hình ảnh phục vụ báo cáo.
+- Tạo 5 file CSV thống kê EDA.
+- Xác định sự khác biệt về kích thước và
+  hình dạng giữa hai giống gạo.
+- Xác định các đặc trưng có tiềm năng
+  phân loại tốt.
+- Phát hiện các cặp đặc trưng có tương
+  quan tuyến tính mạnh.
+- Hoàn thiện phương án tiền xử lý dữ liệu.
+
+### Công việc tiếp theo
+
+- Xây dựng Majority Class Baseline.
+- Huấn luyện Decision Tree cơ sở.
+- Đánh giá mô hình trên tập Validation.
+- Khảo sát ảnh hưởng của max_depth.
+- Thực hiện Cost Complexity Pruning.
+- Xây dựng mô hình Random Forest.
