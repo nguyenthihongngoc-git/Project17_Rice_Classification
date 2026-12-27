@@ -35,25 +35,91 @@ giữa hai lớp. Phương pháp chia phân tầng
 
 ## 5. Chất lượng dữ liệu
 
-- Kiểm tra cấu trúc dữ liệu: Đã thực hiện.
-- Kiểm tra số lượng mẫu: Đã thực hiện.
-- Kiểm tra nhãn: Đã xác nhận hai lớp.
-- Kiểm tra giá trị thiếu: Chưa thực hiện.
-- Kiểm tra bản ghi trùng lặp: Chưa thực hiện.
-- Kiểm tra giá trị bất thường: Chưa thực hiện.
+Kết quả kiểm tra bộ dữ liệu:
 
-Các kết quả kiểm tra còn lại sẽ được cập nhật
-sau bước kiểm tra và tiền xử lý dữ liệu.
+- Tổng số mẫu: 3810.
+- Số đặc trưng đầu vào: 7.
+- Số biến mục tiêu: 1.
+- Kiểm tra cấu trúc dữ liệu: PASSED.
+- Giá trị thiếu: 0.
+- Bản ghi trùng lặp: 0.
+- Bản ghi trùng đặc trưng: 0.
+- Xung đột nhãn: 0.
+- Giá trị không hợp lệ: 0.
+- Giá trị không hữu hạn: 0.
 
-## 6. Phương án phân chia dữ liệu
+### 5.1. Kiểm tra giá trị ngoại lệ
 
-- Train: 70%.
-- Validation: 15%.
-- Test: 15%.
+Phương pháp sử dụng: IQR với hệ số 1.5.
+Việc kiểm tra được thực hiện trên tập Train.
+
+| Đặc trưng | Số giá trị ngoại lệ |
+|---|---:|
+| Area | 2 |
+| Perimeter | 0 |
+| Major_Axis_Length | 0 |
+| Minor_Axis_Length | 48 |
+| Eccentricity | 11 |
+| Convex_Area | 1 |
+| Extent | 0 |
+
+Đặc trưng Minor_Axis_Length có số lượng
+giá trị ngoại lệ cao nhất, chiếm khoảng
+1.80% số mẫu trong tập Train.
+
+Các giá trị ngoại lệ được giữ nguyên vì
+chưa có bằng chứng cho thấy đây là dữ liệu
+sai hoặc lỗi trong quá trình thu thập.
+
+Không thực hiện chuẩn hóa dữ liệu do các
+mô hình Decision Tree và Random Forest
+không yêu cầu bước này.
+
+## 6. Phân chia dữ liệu
+
+- Phương pháp: Stratified Split.
 - Random seed: 42.
+- Tỷ lệ phân chia: 70/15/15.
 
-Các bản ghi có cùng đặc trưng được giữ
-trong cùng một tập để hạn chế Data Leakage.
+### 6.1. Kết quả phân chia
+
+| Tập dữ liệu | Số mẫu | Tỷ lệ | Cammeo | Osmancik |
+|---|---:|---:|---:|---:|
+| Train | 2667 | 70.00% | 1141 | 1526 |
+| Validation | 571 | 14.99% | 244 | 327 |
+| Test | 572 | 15.01% | 245 | 327 |
+| Tổng | 3810 | 100% | 1630 | 2180 |
+
+### 6.2. Kiểm tra Data Leakage
+
+- Train và Validation: PASSED.
+- Train và Test: PASSED.
+- Validation và Test: PASSED.
+- Kiểm tra tổng số mẫu: PASSED.
+
+Không phát hiện các bản ghi có cùng
+đặc trưng xuất hiện giữa các tập dữ liệu.
+
+Tập Train được sử dụng để phân tích
+khám phá dữ liệu và huấn luyện mô hình.
+
+Tập Validation được sử dụng để lựa chọn
+mô hình và điều chỉnh siêu tham số.
+
+Tập Test chỉ được sử dụng để đánh giá
+mô hình cuối cùng.
+
+### 6.3. Tệp dữ liệu đầu ra
+
+- data/processed/train.csv
+- data/processed/validation.csv
+- data/processed/test.csv
+
+### 6.4. Tệp báo cáo kiểm tra
+
+- reports/results/data_quality.json
+- reports/results/outlier_report.csv
+- reports/results/split_summary.csv
 
 ## 7. Mục đích sử dụng
 

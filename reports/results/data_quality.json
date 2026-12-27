@@ -1,0 +1,32 @@
+{
+    "total_samples": 3810,
+    "original_columns": 8,
+    "missing_values": 0,
+    "missing_by_feature": {
+        "Area": 0,
+        "Perimeter": 0,
+        "Major_Axis_Length": 0,
+        "Minor_Axis_Length": 0,
+        "Eccentricity": 0,
+        "Convex_Area": 0,
+        "Extent": 0,
+        "Class": 0
+    },
+    "full_duplicates": 0,
+    "feature_duplicates": 0,
+    "label_conflicts": 0,
+    "invalid_values": 0,
+    "invalid_by_feature": {
+        "Area": 0,
+        "Perimeter": 0,
+        "Major_Axis_Length": 0,
+        "Minor_Axis_Length": 0,
+        "Eccentricity": 0,
+        "Convex_Area": 0,
+        "Extent": 0
+    },
+    "non_finite_values": 0,
+    "split_method": "Stratified Split",
+    "random_seed": 42,
+    "data_leakage_check": "PASSED"
+}

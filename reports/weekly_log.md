@@ -40,3 +40,39 @@ khả năng import các thư viện cần thiết.
 - Kiểm tra giá trị thiếu và trùng lặp.
 - Phân chia Train, Validation và Test.
 - Phân tích khám phá dữ liệu EDA.
+
+## Giai đoạn kiểm tra và tiền xử lý dữ liệu
+
+### Công việc đã thực hiện
+
+- Kiểm tra cấu trúc và kiểu dữ liệu.
+- Kiểm tra giá trị thiếu.
+- Kiểm tra bản ghi trùng lặp.
+- Kiểm tra xung đột nhãn.
+- Kiểm tra giá trị không hợp lệ.
+- Phân chia dữ liệu bằng Stratified Split.
+- Kiểm tra trùng đặc trưng giữa các tập.
+- Phát hiện ngoại lệ bằng phương pháp IQR.
+- Cập nhật Data Card.
+- Lưu báo cáo chất lượng dữ liệu.
+
+### Kết quả đạt được
+
+- Không phát hiện giá trị thiếu.
+- Không phát hiện bản ghi trùng lặp.
+- Không phát hiện xung đột nhãn.
+- Không phát hiện giá trị không hợp lệ.
+- Train: 2667 mẫu.
+- Validation: 571 mẫu.
+- Test: 572 mẫu.
+- Kiểm tra trùng đặc trưng giữa các tập:
+  tất cả đều PASSED.
+- Giữ nguyên các giá trị ngoại lệ.
+
+### Công việc tiếp theo
+
+- Phân tích khám phá dữ liệu (EDA).
+- Phân tích phân bố các đặc trưng.
+- Phân tích tương quan giữa các biến.
+- Khảo sát sự khác biệt giữa hai giống gạo.
+- Xây dựng mô hình Baseline.

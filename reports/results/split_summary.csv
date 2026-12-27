@@ -1,0 +1,4 @@
+Split,Samples,Percentage,Cammeo,Osmancik
+train,2667,70.0,1141,1526
+validation,571,14.99,244,327
+test,572,15.01,245,327
