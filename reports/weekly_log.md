@@ -198,3 +198,52 @@ Ngày thực hiện: 27/12/2026.
 - So sánh cây trước và sau cắt tỉa.
 - Lựa chọn cấu hình cây cắt tỉa phù hợp.
 - Tiếp tục xây dựng Random Forest.
+
+## Cost Complexity Pruning - Decision Tree
+
+### Công việc đã thực hiện
+
+- Xây dựng chương trình khảo sát Cost Complexity Pruning.
+- Xác định 75 giá trị ccp_alpha từ tập Train.
+- Huấn luyện và đánh giá các cấu hình trên tập Validation.
+- Phân tích Accuracy, F1-macro và ROC-AUC.
+- Phân tích độ sâu, số nút lá và Generalization Gap.
+- Lựa chọn cấu hình cắt tỉa phù hợp.
+- So sánh với Decision Tree Depth 1 và Best Depth.
+- Trực quan hóa kết quả bằng 8 biểu đồ.
+- Lưu mô hình và hoàn thiện báo cáo thực nghiệm.
+
+### Kết quả đạt được
+
+- Best CCP Alpha: 0.0014934657936732341.
+- Actual Depth: 3.
+- Number of Leaves: 6.
+- Number of Nodes: 11.
+- Train Accuracy: 93.33%.
+- Validation Accuracy: 91.77%.
+- Validation F1-macro: 91.57%.
+- Validation ROC-AUC: 96.11%.
+- Generalization Gap: 1.56 điểm phần trăm.
+- Giảm 96.94% số nút lá so với cây không cắt tỉa.
+
+### Sản phẩm hoàn thành
+
+- src/pruning_experiment.py
+- models/decision_tree_pruned.joblib
+- reports/pruning_report.md
+- reports/results/pruning_path.csv
+- reports/results/pruning_experiment.csv
+- reports/results/best_pruning_summary.json
+- reports/results/pruning_model_comparison.csv
+- 8 biểu đồ trong reports/figures.
+
+### Trạng thái
+
+Completed.
+
+### Công việc tiếp theo
+
+- Tiếp tục thực nghiệm các mô hình theo yêu cầu đề bài.
+- So sánh hiệu quả và độ phức tạp của các mô hình.
+- Lựa chọn mô hình cuối cùng dựa trên tập Validation.
+- Tiếp tục giữ riêng tập Test.

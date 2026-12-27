@@ -1,0 +1,13 @@
+{
+    "ccp_alpha": 0.0014934657936732341,
+    "actual_depth": 3,
+    "number_of_leaves": 6,
+    "number_of_nodes": 11,
+    "train_accuracy": 0.9332583427071616,
+    "validation_accuracy": 0.9176882661996497,
+    "validation_precision_macro": 0.9169103191006704,
+    "validation_recall_macro": 0.9146112197322906,
+    "validation_f1_macro": 0.9156856646465408,
+    "validation_roc_auc": 0.9610969068030281,
+    "accuracy_gap": 0.015570076507511854
+}
