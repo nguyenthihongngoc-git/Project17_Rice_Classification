@@ -1,0 +1,17 @@
+{
+    "method": "Stratified 5-Fold Cross-Validation",
+    "selection_metric": "F1-macro",
+    "best_ccp_alpha": 0.008791176372110528,
+    "best_cv_f1_macro": 0.9262208798317783,
+    "cv_std_f1_macro": 0.00844317395453637,
+    "tree_depth": 2,
+    "number_of_leaves": 3,
+    "number_of_nodes": 5,
+    "validation_metrics": {
+        "Accuracy": 0.9176882661996497,
+        "Precision_macro": 0.9173867454963491,
+        "Recall_macro": 0.9140910913921894,
+        "F1_macro": 0.9155912574974603,
+        "ROC_AUC": 0.923603800070186
+    }
+}

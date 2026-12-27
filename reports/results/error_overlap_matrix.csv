@@ -1,0 +1,7 @@
+,DT_Depth1,DT_BestDepth,DT_Pruned,DT_Pruned_CV,RF_Original,RF_Tuned
+DT_Depth1,47,46,46,47,37,43
+DT_BestDepth,46,47,47,46,37,42
+DT_Pruned,46,47,47,46,37,42
+DT_Pruned_CV,47,46,46,47,37,43
+RF_Original,37,37,37,37,42,40
+RF_Tuned,43,42,42,43,40,46

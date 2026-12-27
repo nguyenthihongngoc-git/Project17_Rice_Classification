@@ -1,0 +1,57 @@
+{
+    "model": "Random Forest Tuned",
+    "parameters": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "train_metrics": {
+        "Accuracy": 0.9415073115860517,
+        "Precision_macro": 0.9406158264970179,
+        "Recall_macro": 0.9398202124323585,
+        "F1_macro": 0.9402090123648403,
+        "ROC_AUC": 0.987771412949713
+    },
+    "validation_metrics": {
+        "Accuracy": 0.9194395796847635,
+        "Precision_macro": 0.9205892076085851,
+        "Recall_macro": 0.9145798866997543,
+        "F1_macro": 0.917146137734373,
+        "ROC_AUC": 0.9703777510402567
+    },
+    "accuracy_gap": 0.02206773190128819,
+    "f1_gap": 0.0230628746304673,
+    "number_of_trees": 100,
+    "mean_tree_depth": 5.0,
+    "total_nodes": 5374,
+    "total_leaves": 2737,
+    "model_size_kib": 639.9306640625,
+    "training_time_seconds": 0.20566759999996975,
+    "confusion_matrix": [
+        [
+            215,
+            29
+        ],
+        [
+            17,
+            310
+        ]
+    ]
+}

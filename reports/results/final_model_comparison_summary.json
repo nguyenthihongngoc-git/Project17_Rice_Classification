@@ -1,0 +1,8 @@
+{
+    "selection_metric": "Validation F1-macro",
+    "best_model": "Random Forest",
+    "validation_accuracy": 0.9264448336252189,
+    "validation_f1_macro": 0.9241651909941817,
+    "validation_roc_auc": 0.9693688273925903,
+    "note": "Provisional ranking only. Final model selection must also consider cross-validation, complexity and generalization."
+}

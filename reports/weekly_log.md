@@ -293,3 +293,105 @@ Completed.
 - Giữ riêng tập Test trong quá trình lựa chọn.
 - Thực hiện đánh giá cuối cùng trên tập Test.
 - Xây dựng API và giao diện ứng dụng.
+
+## So sánh mô hình, tối ưu tham số và phân tích lỗi phân loại
+
+### 1. Công việc đã thực hiện
+
+- Thực hiện cắt tỉa cây quyết định bằng phương pháp Cost Complexity Pruning kết hợp Stratified 5-Fold Cross-Validation.
+- So sánh hai giá trị ccp_alpha có kết quả Cross-Validation tốt nhất.
+- So sánh các mô hình Decision Tree và Random Forest dựa trên kết quả Validation và Cross-Validation.
+- Tối ưu tham số Random Forest bằng GridSearchCV với 18 cấu hình khác nhau.
+- Phát hiện và khắc phục lỗi sử dụng nhầm cột group_id trong quá trình huấn luyện và Cross-Validation.
+- Thực hiện lại các thực nghiệm bị ảnh hưởng với đúng 7 đặc trưng hình thái của hạt gạo.
+- Kiểm tra và xác nhận cả 7 mô hình đã lưu đều sử dụng đúng các đặc trưng đầu vào.
+- Đánh giá mô hình Random Forest Tuned trên tập Validation.
+- Phân tích các mẫu bị phân loại sai của 6 mô hình học máy.
+- Xây dựng ma trận lỗi chung, biểu đồ phân tán, biểu đồ hộp và thống kê xác suất dự đoán.
+- Hoàn thiện báo cáo phân tích lỗi `error_analysis_report.md`.
+
+### 2. Kết quả đạt được
+
+Cấu hình Random Forest tối ưu:
+
+| Tham số | Giá trị |
+|---|---|
+| n_estimators | 100 |
+| max_depth | 5 |
+| min_samples_leaf | 1 |
+| max_features | sqrt |
+| random_state | 42 |
+
+Kết quả đánh giá Random Forest Tuned:
+
+| Chỉ số | Kết quả |
+|---|---:|
+| CV F1-macro | 92,45% |
+| Validation Accuracy | 91,94% |
+| Validation Precision-macro | 92,06% |
+| Validation Recall-macro | 91,46% |
+| Validation F1-macro | 91,71% |
+| Validation ROC-AUC | 97,04% |
+| Generalization Gap (Accuracy) | 2,21% |
+| Kích thước mô hình | 639,93 KiB |
+
+Kết quả kiểm tra và phân tích lỗi:
+
+- Cả 7 mô hình đã lưu đều đạt yêu cầu kiểm tra đặc trưng đầu vào.
+- Random Forest Tuned giảm khoảng 81,43% kích thước so với Random Forest Original.
+- Có 518/571 mẫu được cả 6 mô hình dự đoán đúng.
+- Có 53 mẫu bị ít nhất một mô hình phân loại sai.
+- Có 37 mẫu bị cả 6 mô hình phân loại sai.
+- Các mẫu dự đoán sai thường xuất hiện trong vùng có đặc trưng hình thái tương đồng giữa hai giống gạo.
+
+### 3. Nhận xét
+
+Việc tối ưu tham số Random Forest giúp giảm đáng kể độ phức tạp của mô hình và khoảng cách giữa kết quả huấn luyện và đánh giá.
+
+Mặc dù Random Forest Original đạt F1-macro cao hơn trên tập Validation, Random Forest Tuned có kết quả Cross-Validation tốt hơn, kích thước nhỏ hơn và ROC-AUC cao hơn trên Validation.
+
+Kết quả phân tích lỗi cho thấy những mẫu Cammeo có kích thước nhỏ và những mẫu Osmancik có kích thước lớn so với nhóm dự đoán đúng thường dễ bị phân loại nhầm.
+
+Random Forest Tuned được đề xuất làm mô hình triển khai cuối cùng dựa trên sự cân bằng giữa hiệu suất phân loại, khả năng tổng quát hóa và độ phức tạp của mô hình.
+
+### 4. Công việc tiếp theo
+
+- Xác nhận và hoàn thiện báo cáo lựa chọn mô hình cuối cùng.
+- Đánh giá mô hình đã lựa chọn trên tập Test.
+- Tổng hợp các chỉ số và biểu đồ đánh giá cuối cùng.
+- Hoàn thiện Model Card.
+- Xây dựng API dự đoán bằng Flask.
+- Xây dựng giao diện website phân loại gạo.
+- Kiểm thử chức năng và hệ thống.
+- Hoàn thiện báo cáo đồ án và slide thuyết trình.
+
+### 5. Ghi chú
+
+Tập Test chưa được sử dụng trong quá trình huấn luyện, tối ưu tham số, so sánh mô hình và phân tích lỗi. Tập Test chỉ được sử dụng để đánh giá cuối cùng sau khi đã xác nhận và cố định mô hình.
+
+## Lựa chọn mô hình cuối cùng
+
+### Công việc đã thực hiện
+
+- Tổng hợp kết quả Validation và Cross-Validation của sáu mô hình.
+- So sánh hiệu suất, thời gian huấn luyện, độ phức tạp và khả năng giải thích.
+- Sử dụng kết quả Error Analysis để đánh giá hạn chế của các mô hình.
+- Lựa chọn Random Forest Tuned làm mô hình triển khai cuối cùng.
+- Giữ Decision Tree Pruned CV làm mô hình đối chứng.
+- Hoàn thiện báo cáo `model_selection_report.md`.
+
+### Kết quả
+
+- Mô hình được lựa chọn: Random Forest Tuned.
+- File mô hình: `models/random_forest_tuned.joblib`.
+- Validation Accuracy: 91.94%.
+- Validation F1-macro: 91.71%.
+- Validation ROC-AUC: 97.04%.
+- CV F1-macro: 92.45%.
+
+### Công việc tiếp theo
+
+- Cố định mô hình và cấu hình đã lựa chọn.
+- Đánh giá mô hình trên tập Test độc lập.
+- Hoàn thiện Model Card.
+- Xây dựng API và giao diện ứng dụng Flask.
