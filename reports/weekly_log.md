@@ -155,3 +155,46 @@ Ngày thực hiện: 27/12/2026.
 - Xây dựng đường cong độ phức tạp mô hình.
 - Thực hiện Cost Complexity Pruning.
 - Lựa chọn cấu hình Decision Tree phù hợp.
+
+## Giai đoạn khảo sát độ sâu Decision Tree
+
+Ngày thực hiện: 27/12/2026.
+
+### Công việc đã thực hiện
+
+- Xây dựng chương trình depth_experiment.py.
+- Khảo sát 13 cấu hình max_depth.
+- Huấn luyện và đánh giá trên Train
+  và Validation.
+- So sánh Accuracy, Precision-macro,
+  Recall-macro, F1-macro và ROC-AUC.
+- Phân tích độ phức tạp của mô hình.
+- Phân tích Underfitting và Overfitting.
+- Vẽ biểu đồ Train và Validation.
+- Lựa chọn cấu hình có F1-macro cao nhất.
+- Lưu mô hình và kết quả thực nghiệm.
+- Hoàn thiện báo cáo khảo sát độ sâu.
+
+### Kết quả đạt được
+
+- Hoàn thành 13 cấu hình thực nghiệm.
+- Max depth được lựa chọn: 3.
+- Số nút lá: 8.
+- Train Accuracy: 93.33%.
+- Validation Accuracy: 91.77%.
+- Validation F1-macro: 91.57%.
+- Validation ROC-AUC: 96.64%.
+- Accuracy Gap: 1.56 điểm phần trăm.
+- Phát hiện hiện tượng Overfitting rõ
+  khi không giới hạn độ sâu.
+- Tạo 1 file mô hình, 6 biểu đồ,
+  1 file CSV và 1 file JSON.
+- Chưa sử dụng tập Test.
+
+### Công việc tiếp theo
+
+- Nghiên cứu Cost Complexity Pruning.
+- Khảo sát tham số ccp_alpha.
+- So sánh cây trước và sau cắt tỉa.
+- Lựa chọn cấu hình cây cắt tỉa phù hợp.
+- Tiếp tục xây dựng Random Forest.

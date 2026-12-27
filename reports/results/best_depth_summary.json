@@ -1,0 +1,8 @@
+{
+    "max_depth": 3,
+    "actual_depth": 3,
+    "number_of_leaves": 8,
+    "validation_accuracy": 0.9176882661996497,
+    "validation_f1_macro": 0.9156856646465408,
+    "validation_roc_auc": 0.9663608562691133
+}
