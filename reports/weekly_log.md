@@ -116,3 +116,42 @@ Ngày thực hiện: 27/12/2026.
 - Khảo sát ảnh hưởng của max_depth.
 - Thực hiện Cost Complexity Pruning.
 - Xây dựng mô hình Random Forest.
+
+## Giai đoạn xây dựng mô hình Baseline
+
+Ngày thực hiện: 27/12/2026.
+
+### Công việc đã thực hiện
+
+- Xây dựng chương trình src/train.py.
+- Huấn luyện mô hình Majority Class.
+- Huấn luyện Decision Tree với max_depth = 1.
+- Đánh giá mô hình trên Train và Validation.
+- Tính Accuracy, Precision-macro,
+  Recall-macro, F1-macro và ROC-AUC.
+- Xây dựng ma trận nhầm lẫn.
+- Trực quan hóa cấu trúc cây quyết định.
+- So sánh kết quả hai mô hình.
+- Lưu mô hình dưới định dạng joblib.
+- Hoàn thiện báo cáo Baseline.
+
+### Kết quả đạt được
+
+- Majority Class đạt Accuracy 57.27%
+  trên tập Validation.
+- Decision Tree Depth 1 đạt Accuracy
+  91.77% và F1-macro 91.56%.
+- Đặc trưng được lựa chọn tại nút gốc:
+  Major_Axis_Length.
+- Ngưỡng phân chia: 192.169128.
+- Tạo 2 file mô hình, 4 biểu đồ và
+  1 bảng kết quả thực nghiệm.
+- Chưa sử dụng tập Test.
+
+### Công việc tiếp theo
+
+- Khảo sát ảnh hưởng của max_depth.
+- Phân tích Underfitting và Overfitting.
+- Xây dựng đường cong độ phức tạp mô hình.
+- Thực hiện Cost Complexity Pruning.
+- Lựa chọn cấu hình Decision Tree phù hợp.

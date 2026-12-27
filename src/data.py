@@ -16,7 +16,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 
 # Duong dan tai dataset tu UCI
 URL = (
-    "https://archive.ics.uci.edu/static/public/545/"
+   "https://archive.ics.uci.edu/static/public/545/"
     "rice+cammeo+and+osmancik.zip"
 )
 
