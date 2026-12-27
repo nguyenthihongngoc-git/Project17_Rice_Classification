@@ -1,0 +1,19 @@
+{
+    "configuration_id": 15,
+    "number_of_configurations": 24,
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": "sqrt",
+    "criterion": "gini",
+    "random_state": 42,
+    "mean_tree_depth": 16.42,
+    "mean_tree_leaves": 155.68,
+    "total_nodes": 31036,
+    "train_accuracy": 1.0,
+    "validation_accuracy": 0.9264448336252189,
+    "validation_precision_macro": 0.9292171755920413,
+    "validation_recall_macro": 0.9206960946508247,
+    "validation_f1_macro": 0.9241651909941817,
+    "validation_roc_auc": 0.9693688273925903,
+    "accuracy_gap": 0.0735551663747811
+}

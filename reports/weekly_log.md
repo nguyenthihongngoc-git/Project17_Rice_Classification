@@ -247,3 +247,49 @@ Completed.
 - So sánh hiệu quả và độ phức tạp của các mô hình.
 - Lựa chọn mô hình cuối cùng dựa trên tập Validation.
 - Tiếp tục giữ riêng tập Test.
+
+## Random Forest Experiment – Project 17
+
+### Công việc đã thực hiện
+
+- Xây dựng chương trình thực nghiệm Random Forest.
+- Khảo sát 24 cấu hình với các tham số n_estimators, max_depth và max_features.
+- Huấn luyện và đánh giá mô hình trên tập Train và Validation.
+- Lựa chọn cấu hình tốt nhất dựa trên F1-macro.
+- Phân tích Confusion Matrix.
+- Đánh giá Feature Importance và Permutation Importance.
+- So sánh Random Forest với ba mô hình Decision Tree.
+- Phân tích Overfitting và Generalization Gap.
+- Tạo 9 biểu đồ trực quan hóa kết quả.
+- Lưu mô hình và hoàn thiện báo cáo thực nghiệm.
+
+### Kết quả đạt được
+
+- Best Configuration: ID 15.
+- n_estimators: 100.
+- max_depth: None.
+- max_features: sqrt.
+- Train Accuracy: 100%.
+- Validation Accuracy: 92.64%.
+- Validation F1-macro: 92.42%.
+- Validation ROC-AUC: 96.94%.
+- Generalization Gap: 7.36 điểm phần trăm.
+
+### Sản phẩm hoàn thành
+
+- src/random_forest_experiment.py
+- models/random_forest_best.joblib
+- reports/random_forest_report.md
+- 6 file kết quả CSV/JSON trong reports/results.
+- 9 biểu đồ trong reports/figures.
+
+### Trạng thái
+
+Completed.
+
+### Công việc tiếp theo
+
+- Tiếp tục đánh giá và lựa chọn mô hình.
+- Giữ riêng tập Test trong quá trình lựa chọn.
+- Thực hiện đánh giá cuối cùng trên tập Test.
+- Xây dựng API và giao diện ứng dụng.
